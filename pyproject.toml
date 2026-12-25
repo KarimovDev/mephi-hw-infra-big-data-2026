@@ -1,0 +1,12 @@
+[project]
+name = "mephi-hw-infra-big-data-2026"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "jupyterlab==4.7.0",
+    "matplotlib==3.11.2",
+    "pandas==2.3.3",
+    "pyarrow==27.0.0",
+    "pyspark==4.3.0",
+    "seaborn==0.13.2",
+]
